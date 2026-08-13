@@ -2,70 +2,192 @@ import React from "react";
 
 const CallToAction = () => {
   return (
-    <div
-       className="relative w-full pt-[80px]">
-      <img
-        src= "/assests/calltoaction.png"
-        alt=""
-        className="absolute inset-0 w-full h-full object-cover object-center"
-        />
-      {/* Optional Dark Overlay */}
-      <div className="absolute inset-0 bg-white/20"></div>
+    <section className="w-full bg-white overflow-hidden">
 
-      <div className="relative z-10 max-w-7xl mx-auto w-full px-5 sm:px-8 md:px-12 lg:px-20 py-16 sm:py-20 lg:py-24">
-        <div className="grid grid-cols-1 lg:grid-cols-2 items-center gap-12 lg:gap-20">
+      {/* =====================================================
+          CTA SECTION
+      ===================================================== */}
 
-          {/* LEFT SIDE IMAGE */}
-          <div className="flex justify-center lg:justify-start order-1">
-            <img
+      <div
+        className="
+          relative
+          w-full
+          max-w-7xl
+          mx-auto
+          px-5
+          sm:px-8
+          md:px-12
+          lg:px-16
+          py-16
+          sm:py-20
+          lg:py-24
+        "
+      >
+
+        {/* ===================================================
+            CTA IMAGE CONTAINER
+        =================================================== */}
+
+        <div className="relative w-full">
+
+          {/* =================================================
+              BACKGROUND IMAGE
+
+              calltoaction.png already contains:
+              - blue background
+              - phone
+              - pencil
+              - cursor
+              - pink shape
+          ================================================= */}
+
+          <img
+            src="/assests/calltoaction.png"
+            alt="Call to action"
+            className="
+              block
+              w-full
+              h-auto
+              object-contain
+              select-none
+            "
+          />
+
+
+          {/* =================================================
+              TEXT OVERLAY
+          ================================================= */}
+
+          <div
+            className="
+              absolute
+              top-[18%]
+              right-[10%]
+              w-[42%]
+              text-left
+              text-white
+            "
+          >
+
+            {/* Small Label */}
+
+            <p
               className="
-                w-full
-                max-w-[260px]
-                sm:max-w-[330px]
-                md:max-w-[420px]
-                lg:max-w-[500px]
-                xl:max-w-[560px]
-                h-auto
-                object-contain
-                select-none
+                uppercase
+                tracking-[3px]
+                xl:tracking-[4px]
+                text-[8px]
+                sm:text-[9px]
+                md:text-[10px]
+                lg:text-xs
+                font-semibold
+                mb-3
+                sm:mb-4
+                lg:mb-5
               "
-            />
-          </div>
-
-          {/* RIGHT SIDE CONTENT */}
-          <div className="order-2 text-center lg:text-left">
-             
-            <p className="text-white uppercase tracking-[4px] text-xs sm:text-sm md:text-base font-semibold mb-5">
-              05. Call To Action
+            >
+              05. &nbsp; Call to action
             </p>
 
-            <h1 className="text-white font-bold leading-none text-4xl sm:text-5xl md:text-6xl lg:text-7xl xl:text-8xl">
+
+            {/* Heading */}
+
+            <h1
+              className="
+                font-bold
+                leading-[0.95]
+                text-[20px]
+                sm:text-[26px]
+                md:text-[34px]
+                lg:text-[42px]
+                xl:text-[48px]
+              "
+            >
               We Are
             </h1>
 
-            <h1 className="text-white font-bold leading-none mt-2 sm:mt-3 text-4xl sm:text-5xl md:text-6xl lg:text-7xl xl:text-8xl">
+            <h1
+              className="
+                font-bold
+                leading-[0.95]
+                text-[20px]
+                sm:text-[26px]
+                md:text-[34px]
+                lg:text-[42px]
+                xl:text-[48px]
+              "
+            >
               Looking for
             </h1>
 
-            <h1 className="text-white font-bold leading-none mt-2 sm:mt-3 text-4xl sm:text-5xl md:text-6xl lg:text-7xl xl:text-8xl">
+            <h1
+              className="
+                font-bold
+                leading-[0.95]
+                text-[20px]
+                sm:text-[26px]
+                md:text-[34px]
+                lg:text-[42px]
+                xl:text-[48px]
+              "
+            >
               Talented
             </h1>
 
-            <h1 className="text-white font-bold leading-none mt-2 sm:mt-3 text-4xl sm:text-5xl md:text-6xl lg:text-7xl xl:text-8xl">
-  Designers
-</h1>
+            <h1
+              className="
+                font-bold
+                leading-[0.95]
+                text-[20px]
+                sm:text-[26px]
+                md:text-[34px]
+                lg:text-[42px]
+                xl:text-[48px]
+              "
+            >
+              Designers
+            </h1>
 
-{/* Apply Now Button */}
-<div className="mt-8 sm:mt-10">
-  <button className="px-8 py-3 sm:px-10 sm:py-4 bg-white text-black font-semibold text-base sm:text-lg rounded hover:bg-gray-200 transition-all duration-300 hover:scale-105 shadow-lg">
-    Apply Now
-  </button>
-</div>
+
+            {/* Apply Now */}
+
+            <button
+              className="
+                mt-4
+                sm:mt-5
+                lg:mt-7
+                bg-white
+                text-[#6275FF]
+                font-semibold
+                text-[9px]
+                sm:text-[10px]
+                md:text-xs
+                lg:text-sm
+                px-4
+                sm:px-5
+                md:px-6
+                lg:px-7
+                py-2
+                sm:py-2.5
+                md:py-3
+                rounded
+                shadow-md
+                hover:bg-gray-100
+                hover:scale-105
+                transition-all
+                duration-300
+              "
+            >
+              Apply Now
+            </button>
 
           </div>
+
         </div>
+
       </div>
-    </div>
+
+    </section>
   );
 };
 
